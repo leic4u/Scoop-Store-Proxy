@@ -2914,7 +2914,7 @@ bucket/brave-nightly.json, ScoopInstaller/Versions, 1
 bucket/brave-portapps.json, Velgus/Scoop-Portapps, 1
 bucket/brave.json, ScoopInstaller/Extras, 1
 bucket/brave32.json, rasa/scoops, 1
-bucket/breeze.json, batkiz/backit, 1
+bucket/breeze.json, DoveBoy/Apps, 1
 bucket/breitbandmessung.json, ScoopInstaller/Extras, 0
 bucket/brename.json, ScoopInstaller/Main, 1
 bucket/briar-beta.json, ScoopInstaller/Versions, 0
@@ -3128,7 +3128,7 @@ bucket/cemuhook-webgyro.json, kiennq/scoop-misc, 1
 bucket/cemuhook-x.json, kiennq/scoop-misc, 1
 bucket/cemuhook.json, hermanjustnu/scoop-emulators, 0
 bucket/centbrowser-portable.json, naderi/scoop-bucket, 0
-bucket/centbrowser.json, chawyehsu/dorado, 0
+bucket/centbrowser.json, echoiron/echo-scoop, 0
 bucket/centertaskbar.json, ScoopInstaller/Extras, 1
 bucket/centrifugo.json, ScoopInstaller/Main, 1
 bucket/cerbero-suite.json, SayCV/scoop-cvp, 0
@@ -4197,6 +4197,7 @@ bucket/easytier.json, ScoopInstaller/Extras, 1
 bucket/easywsl.json, akirco/aki-apps, 1
 bucket/ebomgen.json, SayCV/scoop-cvp, 1
 bucket/ec2-api-tools.json, ScoopInstaller/Extras, 0
+bucket/echo.json, Weidows-projects/scoop-3rd, 1
 bucket/eclipse-android.json, ScoopInstaller/Extras, 0
 bucket/eclipse-automotive.json, ScoopInstaller/Extras, 0
 bucket/eclipse-committers.json, ScoopInstaller/Extras, 0
@@ -4225,7 +4226,7 @@ bucket/ecspresso.json, ScoopInstaller/Main, 1
 bucket/ect.json, ScoopInstaller/Main, 1
 bucket/ecwolf.json, Calinou/scoop-games, 0
 bucket/ed-market-connector.json, mo-san/scoop-bucket, 1
-bucket/eden-nightly.json, borger/scoop-emulators, 0
+bucket/eden-nightly.json, Calinou/scoop-games, 0
 bucket/eden.json, Calinou/scoop-games, 0
 bucket/edex-ui.json, ScoopInstaller/Extras, 1
 bucket/edge-TTS-record.json, dodorz/scoop, 0
@@ -6463,7 +6464,7 @@ bucket/lazyssh.json, ScoopInstaller/Main, 1
 bucket/lazyworktree.json, aliesbelik/poldi, 1
 bucket/lbry-desktop.json, chawyehsu/dorado, 1
 bucket/lbry.json, ScoopInstaller/Extras, 1
-bucket/lceda-pro.json, chawyehsu/dorado, 0
+bucket/lceda-pro.json, ivaquero/scoopet, 0
 bucket/lceda.json, ivaquero/scoopet, 0
 bucket/lcow.json, ScoopInstaller/Versions, 1
 bucket/ldap-admin.json, ScoopInstaller/Extras, 0
@@ -7047,6 +7048,7 @@ bucket/mellowplayer.json, ScoopInstaller/Extras, 1
 bucket/melodia.json, DoveBoy/Apps, 1
 bucket/melonds.json, Calinou/scoop-games, 1
 bucket/melonloader-installer.json, brian6932/dank-scoop, 1
+bucket/melox.json, DoveBoy/Apps, 1
 bucket/memcached.json, ScoopInstaller/Main, 1
 bucket/memo.json, brian6932/dank-scoop, 0
 bucket/memory-checker.json, brian6932/dank-scoop, 1
@@ -7081,7 +7083,7 @@ bucket/metastore.json, ScoopInstaller/Main, 1
 bucket/meteor.json, aliesbelik/poldi, 1
 bucket/metrogit.json, ScoopInstaller/Extras, 1
 bucket/mfgtools.json, ScoopInstaller/Main, 1
-bucket/mgba-dev.json, Calinou/scoop-games, 0
+bucket/mgba-dev.json, borger/scoop-emulators, 0
 bucket/mgba.json, Calinou/scoop-games, 1
 bucket/mgtv.json, DoveBoy/Apps, 0
 bucket/mhc2-dev.json, seumsc/scoop-seu, 1
@@ -9803,7 +9805,7 @@ bucket/routedns.json, brian6932/dank-scoop, 0
 bucket/routerpassview.json, ScoopInstaller/Nirsoft, 0
 bucket/rovr.json, aliesbelik/poldi, 1
 bucket/rozi.json, iquiw/scoop-bucket, 1
-bucket/rpcs3.json, Calinou/scoop-games, 1
+bucket/rpcs3.json, borger/scoop-emulators, 1
 bucket/rpgm-decrypt.json, cc713/ownscoop, 1
 bucket/rpgmdec.json, cc713/ownscoop, 1
 bucket/rpi.json, dodorz/scoop, 1
@@ -9896,6 +9898,7 @@ bucket/runtimeclassesview.json, ScoopInstaller/Nirsoft, 0
 bucket/rust-analyzer.json, ScoopInstaller/Main, 1
 bucket/rust-glancer.json, ScoopInstaller/Main, 1
 bucket/rust-gnu.json, ScoopInstaller/Main, 0
+bucket/rust-gnullvm.json, ScoopInstaller/Main, 0
 bucket/rust-msvc-nightly.json, ScoopInstaller/Versions, 0
 bucket/rust-msvc.json, ScoopInstaller/Main, 0
 bucket/rust-nightly.json, ScoopInstaller/Versions, 0
@@ -9920,8 +9923,8 @@ bucket/rvgl-launcher.json, Calinou/scoop-games, 0
 bucket/rvgl.json, Calinou/scoop-games, 0
 bucket/rxrepl.json, ScoopInstaller/Extras, 0
 bucket/rye.json, ScoopInstaller/Main, 1
-bucket/ryujinx-canary.json, borger/scoop-emulators, 0
-bucket/ryujinx.json, borger/scoop-emulators, 0
+bucket/ryujinx-canary.json, Calinou/scoop-games, 0
+bucket/ryujinx.json, Calinou/scoop-games, 0
 bucket/ryusak.json, kiennq/scoop-misc, 1
 bucket/ryzen-controller.json, ScoopInstaller/Extras, 0
 bucket/ryzenadj.json, ScoopInstaller/Main, 1
@@ -10072,6 +10075,7 @@ bucket/scoop-backup-KNOXDEV.json, DoveBoy/Apps, 1
 bucket/scoop-completion.json, ScoopInstaller/Extras, 1
 bucket/scoop-ext.json, Weidows-projects/scoop-3rd, 1
 bucket/scoop-find.json, amorphobia/siku, 1
+bucket/scoop-gh-proxy.json, Weidows-projects/scoop-3rd, 1
 bucket/scoop-hook.json, amorphobia/siku, 1
 bucket/scoop-sd.json, ScoopInstaller/Extras, 1
 bucket/scoop-search-chriscp.json, DoveBoy/Apps, 1
@@ -10106,6 +10110,7 @@ bucket/scribus-dev.json, ScoopInstaller/Versions, 0
 bucket/scribus.json, ScoopInstaller/Extras, 0
 bucket/scriptcs.json, ScoopInstaller/Main, 0
 bucket/scskiller.json, Calinou/scoop-games, 1
+bucket/sctl.json, ViCrack/scoop-bucket, 1
 bucket/scummvm-nightly.json, hermanjustnu/scoop-emulators, 0
 bucket/scummvm.json, Calinou/scoop-games, 0
 bucket/sd-card-formatter.json, ScoopInstaller/Extras, 0
@@ -11863,6 +11868,7 @@ bucket/wezterm.json, ScoopInstaller/Extras, 1
 bucket/wfc.json, naderi/scoop-bucket, 0
 bucket/wfinfo.json, Calinou/scoop-games, 1
 bucket/wgcf.json, ScoopInstaller/Main, 1
+bucket/wget-arm64.json, ScoopInstaller/Main, 0
 bucket/wget.json, ScoopInstaller/Main, 0
 bucket/wget120.json, ScoopInstaller/Versions, 0
 bucket/wget2.json, ScoopInstaller/Main, 1
@@ -12446,7 +12452,7 @@ bucket/ytplayer.json, DoveBoy/Apps, 1
 bucket/ytsage.json, DoveBoy/Apps, 1
 bucket/ytsubconverter.json, ScoopInstaller/Extras, 1
 bucket/ytt.json, ScoopInstaller/Main, 1
-bucket/yuanbao.json, dodorz/scoop, 0
+bucket/yuanbao.json, akirco/aki-apps, 1
 bucket/yubico-piv-tool.json, ScoopInstaller/Main, 0
 bucket/yubikey-manager-cli.json, ScoopInstaller/Main, 1
 bucket/yubikey-manager-qt.json, ScoopInstaller/Extras, 0
