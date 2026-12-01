@@ -6,7 +6,7 @@ bucket/0xProto-NF.json, matthewjberger/scoop-nerd-fonts, 1
 bucket/0xProto.json, renxia/scoop-bucket, 1
 bucket/10x-np.json, ScoopInstaller/Nonportable, 0
 bucket/115chrome.json, echoiron/echo-scoop, 0
-bucket/115life.json, echoiron/echo-scoop, 0
+bucket/115life.json, amorphobia/siku, 0
 bucket/11game-platform.json, SayCV/scoop-cvp, 0
 bucket/123pan.json, akirco/aki-apps, 1
 bucket/163MusicLyrics.json, hu3rror/scoop-muggle, 1
@@ -6048,7 +6048,7 @@ bucket/jf-open-huninn.json, matthewjberger/scoop-nerd-fonts, 1
 bucket/jfrog.json, ScoopInstaller/Main, 0
 bucket/jhead.json, ScoopInstaller/Main, 0
 bucket/jianying-pro.json, ivaquero/scoopet, 0
-bucket/jianyingpro.json, chawyehsu/dorado, 0
+bucket/jianyingpro.json, akirco/aki-apps, 0
 bucket/jid.json, ScoopInstaller/Main, 1
 bucket/jigsaw.json, ScoopInstaller/Extras, 0
 bucket/jijidown.json, amorphobia/siku, 0
@@ -7087,7 +7087,7 @@ bucket/metastore.json, ScoopInstaller/Main, 1
 bucket/meteor.json, aliesbelik/poldi, 1
 bucket/metrogit.json, ScoopInstaller/Extras, 1
 bucket/mfgtools.json, ScoopInstaller/Main, 1
-bucket/mgba-dev.json, hermanjustnu/scoop-emulators, 0
+bucket/mgba-dev.json, Calinou/scoop-games, 0
 bucket/mgba.json, Calinou/scoop-games, 1
 bucket/mgtv.json, DoveBoy/Apps, 0
 bucket/mhc2-dev.json, seumsc/scoop-seu, 1
@@ -9102,7 +9102,7 @@ bucket/powertoys-np.json, ScoopInstaller/Nonportable, 1
 bucket/powertoys.json, ScoopInstaller/Extras, 1
 bucket/pping.json, wzv5/ScoopBucket, 1
 bucket/ppink.json, ScoopInstaller/Extras, 1
-bucket/ppsspp-dev.json, Calinou/scoop-games, 0
+bucket/ppsspp-dev.json, borger/scoop-emulators, 0
 bucket/ppsspp.json, Calinou/scoop-games, 0
 bucket/praat.json, ScoopInstaller/Extras, 1
 bucket/pragtical-rolling.json, ScoopInstaller/Versions, 1
@@ -11149,9 +11149,9 @@ bucket/tinynvidiaupdatechecker.json, ScoopInstaller/Extras, 1
 bucket/tinypng.json, DoveBoy/Apps, 1
 bucket/tinyrdm.json, ScoopInstaller/Extras, 1
 bucket/tinytask.json, ScoopInstaller/Extras, 1
-bucket/tinytex-extra.json, cderv/r-bucket, 1
-bucket/tinytex-min.json, cderv/r-bucket, 1
-bucket/tinytex.json, cderv/r-bucket, 1
+bucket/tinytex-extra.json, batkiz/backit, 1
+bucket/tinytex-min.json, batkiz/backit, 1
+bucket/tinytex.json, batkiz/backit, 1
 bucket/tixati.json, ScoopInstaller/Extras, 0
 bucket/tixl-pre.json, ScoopInstaller/Versions, 1
 bucket/tixl.json, ScoopInstaller/Extras, 1
