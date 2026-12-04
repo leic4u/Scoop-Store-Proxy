@@ -4105,6 +4105,7 @@ bucket/driver-serial-pl2303-v2008-3.3.2.105.json, SayCV/scoop-cvp, 1
 bucket/driver-serial-pl2303-v2013-3.4.48.272.json, SayCV/scoop-cvp, 1
 bucket/driver-serial-silabs-cp210x.json, SayCV/scoop-cvp, 0
 bucket/drivers-backup.json, SayCV/scoop-cvp, 1
+bucket/drivers-printer-adobe-pdf.json, SayCV/scoop-cvp, 1
 bucket/driverstoreexplorer.json, ScoopInstaller/Extras, 1
 bucket/driverview.json, ScoopInstaller/Nirsoft, 0
 bucket/drmemory.json, ScoopInstaller/Main, 1
@@ -5745,7 +5746,6 @@ bucket/iconv.json, ScoopInstaller/Main, 0
 bucket/iconview.json, ScoopInstaller/Extras, 0
 bucket/id3mtag.json, rasa/scoops, 1
 bucket/ida-free.json, ScoopInstaller/Extras, 0
-bucket/ida64pro.json, SayCV/scoop-cvp, 1
 bucket/idcard-generator.json, DoveBoy/Apps, 1
 bucket/iddsampledriver-ge9-np.json, ScoopInstaller/Nonportable, 1
 bucket/idea-community.json, ScoopInstaller/Extras, 1
@@ -6469,7 +6469,7 @@ bucket/lazyssh.json, ScoopInstaller/Main, 1
 bucket/lazyworktree.json, aliesbelik/poldi, 1
 bucket/lbry-desktop.json, chawyehsu/dorado, 1
 bucket/lbry.json, ScoopInstaller/Extras, 1
-bucket/lceda-pro.json, ivaquero/scoopet, 0
+bucket/lceda-pro.json, chawyehsu/dorado, 0
 bucket/lceda.json, ivaquero/scoopet, 0
 bucket/lcow.json, ScoopInstaller/Versions, 1
 bucket/ldap-admin.json, ScoopInstaller/Extras, 0
@@ -8380,7 +8380,7 @@ bucket/pcregrep.json, ScoopInstaller/Main, 0
 bucket/pcstory.json, Weidows-projects/scoop-3rd, 0
 bucket/pcsx2-avx2-qt.json, hermanjustnu/scoop-emulators, 1
 bucket/pcsx2-avx2-vxwidgets.json, hermanjustnu/scoop-emulators, 1
-bucket/pcsx2-dev.json, borger/scoop-emulators, 1
+bucket/pcsx2-dev.json, Calinou/scoop-games, 1
 bucket/pcsx2-sse4-qt.json, hermanjustnu/scoop-emulators, 1
 bucket/pcsx2-sse4-vxwidgets.json, hermanjustnu/scoop-emulators, 1
 bucket/pcsx2.json, Deide/deide-bucket, 1
@@ -9812,7 +9812,7 @@ bucket/routedns.json, brian6932/dank-scoop, 0
 bucket/routerpassview.json, ScoopInstaller/Nirsoft, 0
 bucket/rovr.json, aliesbelik/poldi, 1
 bucket/rozi.json, iquiw/scoop-bucket, 1
-bucket/rpcs3.json, borger/scoop-emulators, 1
+bucket/rpcs3.json, Calinou/scoop-games, 1
 bucket/rpgm-decrypt.json, cc713/ownscoop, 1
 bucket/rpgmdec.json, cc713/ownscoop, 1
 bucket/rpi.json, dodorz/scoop, 1
@@ -11379,7 +11379,7 @@ bucket/uget-integrator.json, ScoopInstaller/Extras, 1
 bucket/uget-portable.json, naderi/scoop-bucket, 0
 bucket/uget.json, ScoopInstaller/Extras, 0
 bucket/ugit.json, ScoopInstaller/Main, 1
-bucket/ugreen-nas.json, SayCV/scoop-cvp, 0
+bucket/ugreen-nas.json, SayCV/scoop-cvp, 1
 bucket/ugrep.json, ScoopInstaller/Main, 1
 bucket/uhexen2.json, Calinou/scoop-games, 0
 bucket/uiforetw.json, ScoopInstaller/Extras, 1
@@ -11692,7 +11692,7 @@ bucket/vmware-autounlocker.json, naderi/scoop-bucket, 1
 bucket/vmware-horizon-client-np.json, TheRandomLabs/scoop-nonportable, 0
 bucket/vmware-workstation-player-np.json, ScoopInstaller/Nonportable, 0
 bucket/vmware-workstation-pro.json, ivaquero/scoopet, 1
-bucket/vmware-ws-pro.json, SayCV/scoop-cvp, 0
+bucket/vmware-ws-pro.json, SayCV/scoop-cvp, 1
 bucket/vncpassview.json, ScoopInstaller/Nirsoft, 0
 bucket/vnite.json, Calinou/scoop-games, 1
 bucket/vnote.json, ScoopInstaller/Extras, 1
@@ -12262,7 +12262,7 @@ bucket/xdman-beta.json, ScoopInstaller/Versions, 1
 bucket/xdman.json, ScoopInstaller/Extras, 1
 bucket/xdoc2txt.json, mo-san/scoop-bucket, 0
 bucket/xebra.json, Calinou/scoop-games, 0
-bucket/xemu-dev.json, borger/scoop-emulators, 1
+bucket/xemu-dev.json, Calinou/scoop-games, 1
 bucket/xemu.json, Calinou/scoop-games, 1
 bucket/xenia-canary.json, Calinou/scoop-games, 1
 bucket/xenia-edge.json, Calinou/scoop-games, 1
@@ -12743,6 +12743,8 @@ scripts/install-python-package.ps1, TheRandomLabs/Scoop-Python, 0
 scripts/install_cudnn.ps1, yuusakuri/scoop-bucket, 0
 scripts/install_keypirinha_plugin.ps1, yuusakuri/scoop-bucket, 0
 scripts/install_youtube-dl-animelover1984.ps1, yuusakuri/scoop-bucket, 0
+scripts/iqiyi-cvp/!)卸载清除.bat, SayCV/scoop-cvp, 0
+scripts/iqiyi-cvp/!)绿化处理.bat, SayCV/scoop-cvp, 0
 scripts/irfanview/register-irfanview.reg, beerpiss/scoop-bucket, 0
 scripts/irfanview/unregister-irfanview.reg, beerpiss/scoop-bucket, 0
 scripts/jetbrains/portable.ps1, ScoopInstaller/Extras, 0
