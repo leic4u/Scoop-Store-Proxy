@@ -222,7 +222,6 @@ bucket/BBDownNextGUI.json, cc713/ownscoop, 1
 bucket/BaGeShuo.json, dodorz/scoop, 0
 bucket/Bai-Jamjuree.json, matthewjberger/scoop-nerd-fonts, 0
 bucket/BaiduCDP.json, dodorz/scoop, 1
-bucket/BaiduNetdisk.json, kkzzhizhou/scoop-zapps, 0
 bucket/BaiduPanFilesTransfers.json, dodorz/scoop, 1
 bucket/Bandicam-portable.json, kkzzhizhou/scoop-zapps, 1
 bucket/Bart-Portable.json, ACooper81/scoop-apps, 0
@@ -2219,6 +2218,7 @@ bucket/agave.json, KnotUntied/scoop-fonts, 1
 bucket/age.json, ScoopInstaller/Extras, 1
 bucket/agent-browser.json, ScoopInstaller/Main, 1
 bucket/agent-desktop.json, ScoopInstaller/Main, 1
+bucket/agentmesh.json, ScoopInstaller/Main, 1
 bucket/agentsview-desktop.json, cderv/r-bucket, 1
 bucket/agentsview.json, ScoopInstaller/Main, 1
 bucket/aget-rs.json, amorphobia/siku, 1
@@ -2238,7 +2238,7 @@ bucket/aidoku-cli.json, beerpiss/scoop-bucket, 1
 bucket/aigcpanel.json, ivaquero/scoopet, 1
 bucket/aimp.json, ScoopInstaller/Extras, 0
 bucket/ain.json, aliesbelik/poldi, 1
-bucket/ainiee.json, ivaquero/scoopet, 1
+bucket/ainiee.json, hu3rror/scoop-muggle, 1
 bucket/air.json, ScoopInstaller/Main, 1
 bucket/aircrack-ng.json, ScoopInstaller/Extras, 0
 bucket/airdroid.json, ScoopInstaller/Extras, 0
@@ -2638,6 +2638,7 @@ bucket/backup-start-menu-layout.json, ScoopInstaller/Extras, 0
 bucket/baidu-net-disk.json, yuusakuri/scoop-bucket, 0
 bucket/baidudisk.json, akirco/aki-apps, 0
 bucket/baidunetdisk-cvp.json, SayCV/scoop-cvp, 1
+bucket/baidunetdisk.json, amorphobia/siku, 0
 bucket/baidupcs-go.json, ivaquero/scoopet, 1
 bucket/baimiao-portable.json, SayCV/scoop-cvp, 0
 bucket/baka-mplayer.json, ScoopInstaller/Extras, 1
@@ -3701,6 +3702,7 @@ bucket/dafny.json, ScoopInstaller/Main, 1
 bucket/dagger.json, ScoopInstaller/Main, 1
 bucket/daggerfallunity.json, Calinou/scoop-games, 1
 bucket/daisy.json, DoveBoy/Apps, 1
+bucket/dalibre.json, hu3rror/scoop-muggle, 1
 bucket/dandanplay.json, chawyehsu/dorado, 1
 bucket/dandere2x.json, brian6932/dank-scoop, 1
 bucket/dangerzone.json, ScoopInstaller/Extras, 1
@@ -4828,6 +4830,7 @@ bucket/fping.json, everyx/scoop-bucket, 1
 bucket/fpm.json, ScoopInstaller/Extras, 1
 bucket/fq.json, ScoopInstaller/Main, 1
 bucket/fragment-mono.json, KnotUntied/scoop-fonts, 1
+bucket/framely.json, hu3rror/scoop-muggle, 1
 bucket/franz-portapps.json, Velgus/Scoop-Portapps, 1
 bucket/franz.json, ScoopInstaller/Extras, 1
 bucket/freac-continuous.json, ScoopInstaller/Versions, 1
@@ -5084,6 +5087,7 @@ bucket/git-graph.json, ScoopInstaller/Extras, 1
 bucket/git-igitt.json, naderi/scoop-bucket, 1
 bucket/git-interactive-rebase-tool.json, ScoopInstaller/Main, 1
 bucket/git-istage.json, ScoopInstaller/Main, 0
+bucket/git-knife.json, ScoopInstaller/Extras, 1
 bucket/git-lfs.json, ScoopInstaller/Main, 1
 bucket/git-machete.json, ScoopInstaller/Main, 0
 bucket/git-open.json, ScoopInstaller/Main, 1
@@ -5908,6 +5912,7 @@ bucket/iobit-uninstaller.json, DoveBoy/Apps, 0
 bucket/iobit-unlocker.json, chawyehsu/dorado, 0
 bucket/iobitdriverbooster.json, echoiron/echo-scoop, 0
 bucket/iobituninstaller.json, echoiron/echo-scoop, 0
+bucket/iodine.json, ScoopInstaller/Main, 1
 bucket/iographica.json, ScoopInstaller/Extras, 1
 bucket/iortcw.json, Calinou/scoop-games, 1
 bucket/ios-webkit-debug-proxy.json, ScoopInstaller/Extras, 1
@@ -7047,6 +7052,7 @@ bucket/megatools.json, ScoopInstaller/Main, 0
 bucket/megui.json, ScoopInstaller/Extras, 0
 bucket/meilisearch.json, ScoopInstaller/Main, 1
 bucket/meinplatz.json, ScoopInstaller/Extras, 0
+bucket/meiro.json, hu3rror/scoop-muggle, 1
 bucket/mekhq-dev.json, Calinou/scoop-games, 1
 bucket/mekhq.json, Calinou/scoop-games, 1
 bucket/meld.json, ScoopInstaller/Extras, 0
@@ -7449,7 +7455,7 @@ bucket/mq-lsp.json, cderv/r-bucket, 1
 bucket/mq-mcp.json, cderv/r-bucket, 1
 bucket/mq-tui.json, cderv/r-bucket, 1
 bucket/mq-view.json, cderv/r-bucket, 1
-bucket/mq.json, cderv/r-bucket, 1
+bucket/mq.json, ScoopInstaller/Main, 1
 bucket/mqcr.json, cderv/r-bucket, 1
 bucket/mqtt-cli.json, ScoopInstaller/Extras, 1
 bucket/mqtt-explorer.json, ScoopInstaller/Extras, 1
@@ -7558,6 +7564,7 @@ bucket/mvndaemon.json, ScoopInstaller/Main, 0
 bucket/mweather.json, ScoopInstaller/Nirsoft, 0
 bucket/mycomputermanager.json, DoveBoy/Apps, 1
 bucket/mycrypto.json, chawyehsu/dorado, 1
+bucket/mydouyin.json, hu3rror/scoop-muggle, 1
 bucket/myeventviewer.json, ScoopInstaller/Nirsoft, 0
 bucket/mygo-music.json, batkiz/backit, 1
 bucket/mylastsearch.json, ScoopInstaller/Nirsoft, 0
