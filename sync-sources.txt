@@ -609,7 +609,7 @@ bucket/FiraMono-NF.json, matthewjberger/scoop-nerd-fonts, 1
 bucket/FireAlpaca.json, dodorz/scoop, 0
 bucket/FireGesture.json, dodorz/scoop, 1
 bucket/Firefox-Install.json, ACooper81/scoop-apps, 0
-bucket/Firefox-Portable.json, naderi/scoop-bucket, 0
+bucket/Firefox-Portable.json, ACooper81/scoop-apps, 0
 bucket/FirefoxBeta-Portable.json, ACooper81/scoop-apps, 0
 bucket/FirefoxDeveloper-Portable.json, ACooper81/scoop-apps, 0
 bucket/FirefoxNightly-Portable.json, ACooper81/scoop-apps, 0
@@ -2637,7 +2637,7 @@ bucket/backup-start-menu-layout.json, ScoopInstaller/Extras, 0
 bucket/baidu-net-disk.json, yuusakuri/scoop-bucket, 0
 bucket/baidudisk.json, akirco/aki-apps, 0
 bucket/baidunetdisk-cvp.json, SayCV/scoop-cvp, 1
-bucket/baidunetdisk.json, dodorz/scoop, 0
+bucket/baidunetdisk.json, ivaquero/scoopet, 0
 bucket/baidupcs-go.json, ivaquero/scoopet, 1
 bucket/baimiao-portable.json, SayCV/scoop-cvp, 0
 bucket/baka-mplayer.json, ScoopInstaller/Extras, 1
@@ -2777,7 +2777,7 @@ bucket/bili23-downloader.json, ScoopInstaller/Extras, 1
 bucket/biliTickerBuy.json, Weidows-projects/scoop-3rd, 1
 bucket/bilibili-backup.json, Weidows-projects/scoop-3rd, 1
 bucket/bilibili-desktop.json, amorphobia/siku, 0
-bucket/bilibili-livehime.json, akirco/aki-apps, 0
+bucket/bilibili-livehime.json, chawyehsu/dorado, 0
 bucket/bilibili-manga-downloader.json, DoveBoy/Apps, 1
 bucket/bilibili-toolkit.json, batkiz/backit, 1
 bucket/bilibili.json, chawyehsu/dorado, 0
@@ -5193,7 +5193,7 @@ bucket/gnupg1.json, ScoopInstaller/Main, 0
 bucket/gnuplot.json, ScoopInstaller/Main, 0
 bucket/gnutls.json, ScoopInstaller/Main, 0
 bucket/go-chromecast.json, ScoopInstaller/Extras, 1
-bucket/go-cn.json, akirco/aki-apps, 0
+bucket/go-cn.json, chawyehsu/dorado, 0
 bucket/go-containerregistry.json, ScoopInstaller/Main, 1
 bucket/go-cqhttp.json, ygguorun/scoop-bucket, 1
 bucket/go-drive.json, DoveBoy/Apps, 1
@@ -5609,10 +5609,14 @@ bucket/homebank.json, ScoopInstaller/Extras, 0
 bucket/homedale.json, kkzzhizhou/scoop-zapps, 0
 bucket/honeyview.json, ScoopInstaller/Extras, 0
 bucket/hongdown.json, ScoopInstaller/Extras, 1
-bucket/hongguo-desktop.json, DoveBoy/Apps, 1
+bucket/hongguo-desktop-a312354805.json, DoveBoy/Apps, 1
+bucket/hongguo-desktop-dddmiku.json, DoveBoy/Apps, 1
+bucket/hongguo-desktop-it00021hot.json, DoveBoy/Apps, 1
 bucket/hongguo-drama.json, hu3rror/scoop-muggle, 1
+bucket/hongguo-manju-desktop.json, DoveBoy/Apps, 1
 bucket/hongguo-open-player.json, DoveBoy/Apps, 1
 bucket/hongguo-player.json, DoveBoy/Apps, 1
+bucket/hongguo-short-drama-desktop.json, DoveBoy/Apps, 1
 bucket/hongguo-shortdramabox.json, DoveBoy/Apps, 1
 bucket/hongguo-tv.json, DoveBoy/Apps, 1
 bucket/hongguo-web.json, DoveBoy/Apps, 1
@@ -7063,6 +7067,7 @@ bucket/meld.json, ScoopInstaller/Extras, 0
 bucket/mellow.json, ScoopInstaller/Extras, 1
 bucket/mellowplayer.json, ScoopInstaller/Extras, 1
 bucket/melodia.json, DoveBoy/Apps, 1
+bucket/melonds-nightly.json, Calinou/scoop-games, 0
 bucket/melonds.json, Calinou/scoop-games, 1
 bucket/melonloader-installer.json, brian6932/dank-scoop, 1
 bucket/melox.json, DoveBoy/Apps, 1
@@ -7990,7 +7995,7 @@ bucket/officeins.json, ScoopInstaller/Nirsoft, 0
 bucket/officetool-dotnet.json, kkzzhizhou/scoop-zapps, 0
 bucket/officetool.json, kkzzhizhou/scoop-zapps, 0
 bucket/officetoolplus-with-runtime.json, DoveBoy/Apps, 1
-bucket/officetoolplus.json, naderi/scoop-bucket, 1
+bucket/officetoolplus.json, akirco/aki-apps, 1
 bucket/offlineinsiderenroll.json, ScoopInstaller/Main, 1
 bucket/offlineregistryfinder.json, ScoopInstaller/Nirsoft, 0
 bucket/offlineregistryview.json, ScoopInstaller/Nirsoft, 0
@@ -12281,7 +12286,7 @@ bucket/xdman-beta.json, ScoopInstaller/Versions, 1
 bucket/xdman.json, ScoopInstaller/Extras, 1
 bucket/xdoc2txt.json, mo-san/scoop-bucket, 0
 bucket/xebra.json, Calinou/scoop-games, 0
-bucket/xemu-dev.json, borger/scoop-emulators, 1
+bucket/xemu-dev.json, Calinou/scoop-games, 1
 bucket/xemu.json, Calinou/scoop-games, 1
 bucket/xenia-canary.json, Calinou/scoop-games, 1
 bucket/xenia-edge.json, Calinou/scoop-games, 1
