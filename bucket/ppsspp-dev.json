@@ -1,36 +1,36 @@
 {
-  "version": "2.0-210-g682e8c609701",
-  "description": "Sony PlayStation Portable (PSP) emulator",
+  "version": "2.0-239-gf693ca18084e",
+  "description": "Sony PlayStation Portable (PSP) emulator. Development build",
   "homepage": "https://www.ppsspp.org",
   "license": "GPL-2.0-or-later",
   "architecture": {
     "64bit": {
-      "url": "https://builds.ppsspp.org/builds/v2.0-210-g682e8c609701/ppsspp_win_v2.0-210-g682e8c609701.zip",
-      "hash": "fd466e1a341907be5720cd5ff94523b885804bf434dbf4f7a3715ff04b2079b5",
+      "url": "https://builds.ppsspp.org/builds/v2.0-239-gf693ca18084e/ppsspp_win_v2.0-239-gf693ca18084e.zip",
+      "hash": "017b13b1cce02cd09561c12749bd5f4595a8a137a7fc4982200e930af8b2f27a",
       "shortcuts": [
         [
           "PPSSPPWindows64.exe",
-          "Sony PlayStation Portable [psp][ppsspp] (dev)"
+          "PPSSPP (Development)"
         ]
       ]
     },
     "32bit": {
-      "url": "https://builds.ppsspp.org/builds/v2.0-210-g682e8c609701/ppsspp_win_v2.0-210-g682e8c609701.zip",
-      "hash": "fd466e1a341907be5720cd5ff94523b885804bf434dbf4f7a3715ff04b2079b5",
+      "url": "https://builds.ppsspp.org/builds/v2.0-239-gf693ca18084e/ppsspp_win_v2.0-239-gf693ca18084e.zip",
+      "hash": "017b13b1cce02cd09561c12749bd5f4595a8a137a7fc4982200e930af8b2f27a",
       "shortcuts": [
         [
           "PPSSPPWindows.exe",
-          "Sony PlayStation Portable [psp][ppsspp] (dev)"
+          "PPSSPP (Development)"
         ]
       ]
     },
     "arm64": {
-      "url": "https://builds.ppsspp.org/builds/v2.0-210-g682e8c609701/PPSSPPWindowsARM64_v2.0-210-g682e8c609701.zip",
-      "hash": "08c9df68a51bb55394922762ef4f15da0bf770af8240690b9723bf74d53fc220",
+      "url": "https://builds.ppsspp.org/builds/v2.0-239-gf693ca18084e/PPSSPPWindowsARM64_v2.0-239-gf693ca18084e.zip",
+      "hash": "cd8417fe912f719404e70e396efdd94c984effab872f2b547bc98750e0aac273",
       "shortcuts": [
         [
           "PPSSPPWindowsARM64.exe",
-          "Sony PlayStation Portable [psp][ppsspp] (dev)"
+          "PPSSPP (Development)"
         ]
       ]
     }
@@ -42,13 +42,12 @@
     "}"
   ],
   "persist": [
-    "memstick",
-    "assets",
-    "demos"
+    "demos",
+    "memstick"
   ],
   "checkver": {
     "url": "https://builds.ppsspp.org/meta/history.json",
-    "regex": "ppsspp_win_v(?<version>[\\d.]+)-(?<build>[\\d]+)-g(?<commit>[\\da-fA-F]+)\\.zip",
+    "regex": "v(?<version>[\\d.]+)-(?<build>[\\d]+)-g(?<commit>[\\da-fA-F]+)",
     "replace": "${version}-${build}-g${commit}"
   },
   "autoupdate": {
