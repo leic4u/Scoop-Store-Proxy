@@ -1,21 +1,21 @@
 {
-  "version": "9232-20261217",
+  "version": "9233-20261218",
   "description": "Nintendo Game Boy Advance emulator",
   "homepage": "https://mgba.io/",
   "license": {
-    "url": "https://github.com/mgba-emu/mgba/blob/master/LICENSE",
-    "identifier": "MPL-2.0"
+    "identifier": "MPL-2.0",
+    "url": "https://github.com/mgba-emu/mgba/blob/master/LICENSE"
   },
   "architecture": {
     "64bit": {
-      "url": "https://s3.amazonaws.com/mgba/build/mGBA-build-2026-12-17-win64-9232-25bba728905bdae9be153c5a380adfbcaac80599.7z",
-      "hash": "3af0dae0cf00cad88d57d83c4ae91925fee79e31437b958e886b2fed4b353697",
-      "extract_dir": "mGBA-build-2026-12-17-win64-9232-25bba728905bdae9be153c5a380adfbcaac80599"
+      "url": "https://s3.amazonaws.com/mgba/build/mGBA-build-2026-12-18-win64-9233-7a28684448fed1cb784d261499c7538503c38e80.7z",
+      "hash": "c6be0e5bb0f0def0f4981877d40c1a329da422ec04a73260a831529fbd571583",
+      "extract_dir": "mGBA-build-2026-12-18-win64-9233-7a28684448fed1cb784d261499c7538503c38e80"
     },
     "32bit": {
-      "url": "https://s3.amazonaws.com/mgba/build/mGBA-build-2026-12-17-win32-9232-25bba728905bdae9be153c5a380adfbcaac80599.7z",
-      "hash": "42b10f0f27a94087c6955cb129aa3957828e4d4654e15b8afb30f85792a84655",
-      "extract_dir": "mGBA-build-2026-12-17-win32-9232-25bba728905bdae9be153c5a380adfbcaac80599"
+      "url": "https://s3.amazonaws.com/mgba/build/mGBA-build-2026-12-18-win32-9233-7a28684448fed1cb784d261499c7538503c38e80.7z",
+      "hash": "80561ba74a8bee3d40bb6e4b20b73e20aec37ae4b61fcd9547e7314e92c65823",
+      "extract_dir": "mGBA-build-2026-12-18-win32-9233-7a28684448fed1cb784d261499c7538503c38e80"
     }
   },
   "pre_install": [
@@ -24,25 +24,26 @@
     "}",
     "if (!(Test-Path \"$persist_dir\\config.ini\")) {",
     "   New-Item \"$dir\\config.ini\" -Type File | Out-Null",
+    "   Set-Content \"$dir\\config.ini\" '[ports.qt]'",
+    "   Add-Content \"$dir\\config.ini\" 'savestatePath=savestate'",
+    "   Add-Content \"$dir\\config.ini\" 'patchPath=patch'",
+    "   Add-Content \"$dir\\config.ini\" 'screenshotPath=screenshot'",
+    "   Add-Content \"$dir\\config.ini\" 'cheatsPath=cheats'",
+    "   Add-Content \"$dir\\config.ini\" 'savegamePath=savegame'",
+    "   Add-Content \"$dir\\config.ini\" 'gba.bios=bios/gba_bios.bin'",
+    "   Add-Content \"$dir\\config.ini\" 'gb.bios=bios/gb_bios.bin'",
+    "   Add-Content \"$dir\\config.ini\" 'gbc.bios=bios/gbc_bios.bin'",
+    "   Add-Content \"$dir\\config.ini\" 'sgb.bios=bios/sgb_bios.bin'",
     "}"
-  ],
-  "bin": [
-    [
-      "mGBA.exe",
-      "mgba-dev"
-    ],
-    [
-      "mgba-sdl.exe",
-      "mgba-sdl-dev"
-    ]
   ],
   "shortcuts": [
     [
       "mGBA.exe",
-      "mGBA (dev)"
+      "Nintendo Gane Boy Advance [gba][mgba] (dev)"
     ]
   ],
   "persist": [
+    "bios",
     "cheats",
     "patch",
     "savegame",
