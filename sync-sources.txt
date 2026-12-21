@@ -402,7 +402,6 @@ bucket/CursorAgent.json, dodorz/scoop, 0
 bucket/CuteHttpFileServer-Portable.json, ACooper81/scoop-apps, 0
 bucket/CuteHttpFileServerGUI-Portable.json, ACooper81/scoop-apps, 0
 bucket/CutyCapt.json, dodorz/scoop, 0
-bucket/CwRsync.json, dodorz/scoop, 0
 bucket/CyLog.json, dodorz/scoop, 0
 bucket/CyberShredder.json, dodorz/scoop, 0
 bucket/CzkawkaGUI.json, dodorz/scoop, 1
@@ -1832,7 +1831,7 @@ bucket/TranslucentTB-Install.json, ACooper81/scoop-apps, 1
 bucket/Transmission-Portable.json, ACooper81/scoop-apps, 1
 bucket/TransmissionRemoteGUI-Portable.json, ACooper81/scoop-apps, 1
 bucket/Transwiz-Portable.json, ACooper81/scoop-apps, 0
-bucket/TreeSize.json, kkzzhizhou/scoop-zapps, 0
+bucket/TreeSize.json, DoveBoy/Apps, 0
 bucket/Trout.json, dodorz/scoop, 0
 bucket/TscanPlus.json, ViCrack/scoop-bucket, 1
 bucket/TuBaTool.json, kkzzhizhou/scoop-zapps, 0
@@ -2458,7 +2457,7 @@ bucket/arity.json, cderv/r-bucket, 1
 bucket/ark-cli.json, Weidows-projects/scoop-3rd, 1
 bucket/ark-smart-breeding.json, Calinou/scoop-games, 1
 bucket/ark.json, cderv/r-bucket, 1
-bucket/arke.json, hu3rror/scoop-muggle, 1
+bucket/arke.json, naderi/scoop-bucket, 1
 bucket/armadillo-key-tool.json, SayCV/scoop-cvp, 1
 bucket/armadillo-splicerebase.json, SayCV/scoop-cvp, 0
 bucket/armageddon.json, SayCV/scoop-cvp, 1
@@ -3696,6 +3695,7 @@ bucket/cutter.json, ScoopInstaller/Extras, 1
 bucket/cv4pve-pepper.json, ScoopInstaller/Extras, 1
 bucket/cvc5.json, ScoopInstaller/Main, 1
 bucket/cvs.json, ScoopInstaller/Main, 0
+bucket/cwrsync.json, ScoopInstaller/Main, 0
 bucket/cwtch.json, naderi/scoop-bucket, 0
 bucket/cxbx-reloaded.json, Calinou/scoop-games, 1
 bucket/cyanrip.json, ScoopInstaller/Extras, 1
@@ -4659,7 +4659,7 @@ bucket/firefox-developer-fa.json, naderi/scoop-bucket, 0
 bucket/firefox-developer-it.json, starise/Scoop-Confetti, 1
 bucket/firefox-developer-portable.json, naderi/scoop-bucket, 0
 bucket/firefox-developer-zh-cn-portable.json, Weidows-projects/scoop-3rd, 0
-bucket/firefox-developer-zh-cn.json, chawyehsu/dorado, 0
+bucket/firefox-developer-zh-cn.json, aoisummer/scoop-bucket, 0
 bucket/firefox-developer.json, ScoopInstaller/Versions, 0
 bucket/firefox-eme-free-zh-cn.json, amorphobia/siku, 0
 bucket/firefox-eme-free.json, ScoopInstaller/Extras, 0
@@ -6366,7 +6366,7 @@ bucket/kondo.json, ScoopInstaller/Main, 1
 bucket/konsole-nightly.json, ScoopInstaller/Versions, 0
 bucket/konversation-nightly.json, ScoopInstaller/Versions, 0
 bucket/koodo-reader.json, ScoopInstaller/Extras, 0
-bucket/kook.json, chawyehsu/dorado, 0
+bucket/kook.json, seumsc/scoop-seu, 0
 bucket/kopia-cli.json, DoveBoy/Apps, 1
 bucket/kopia-rc.json, ScoopInstaller/Versions, 1
 bucket/kopia-ui-portable.json, DoveBoy/Apps, 1
@@ -8110,6 +8110,7 @@ bucket/open-vetta.json, ViCrack/scoop-bucket, 1
 bucket/open-video-downloader.json, hu3rror/scoop-muggle, 1
 bucket/open-xrechnung-toolbox.json, naderi/scoop-bucket, 1
 bucket/openai-cli.json, ScoopInstaller/Main, 1
+bucket/openal-soft.json, ScoopInstaller/Main, 1
 bucket/openallegroparser.json, SayCV/scoop-cvp, 1
 bucket/openapi-generator-cli.json, ScoopInstaller/Main, 0
 bucket/openarena.json, Calinou/scoop-games, 0
@@ -8420,7 +8421,7 @@ bucket/pcregrep.json, ScoopInstaller/Main, 0
 bucket/pcstory.json, Weidows-projects/scoop-3rd, 0
 bucket/pcsx2-avx2-qt.json, hermanjustnu/scoop-emulators, 1
 bucket/pcsx2-avx2-vxwidgets.json, hermanjustnu/scoop-emulators, 1
-bucket/pcsx2-dev.json, borger/scoop-emulators, 1
+bucket/pcsx2-dev.json, Calinou/scoop-games, 1
 bucket/pcsx2-sse4-qt.json, hermanjustnu/scoop-emulators, 1
 bucket/pcsx2-sse4-vxwidgets.json, hermanjustnu/scoop-emulators, 1
 bucket/pcsx2.json, Deide/deide-bucket, 1
@@ -12328,7 +12329,7 @@ bucket/xebra.json, Calinou/scoop-games, 0
 bucket/xemu-dev.json, Calinou/scoop-games, 1
 bucket/xemu.json, Calinou/scoop-games, 1
 bucket/xenia-canary.json, Calinou/scoop-games, 1
-bucket/xenia-edge.json, borger/scoop-emulators, 1
+bucket/xenia-edge.json, Calinou/scoop-games, 1
 bucket/xenia.json, Calinou/scoop-games, 1
 bucket/xenos.json, HUMORCE/nuke, 1
 bucket/xenu.json, ScoopInstaller/Extras, 0
