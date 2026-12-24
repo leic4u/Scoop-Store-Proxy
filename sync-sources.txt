@@ -2289,6 +2289,7 @@ bucket/altersend-portable.json, DoveBoy/Apps, 1
 bucket/altersend.json, DoveBoy/Apps, 1
 bucket/alterx.json, ScoopInstaller/Main, 1
 bucket/altools.json, ScoopInstaller/Extras, 0
+bucket/altr.json, ViCrack/scoop-bucket, 0
 bucket/altserver.json, chawyehsu/dorado, 0
 bucket/altsnap.json, ScoopInstaller/Extras, 1
 bucket/altstreamdump.json, ScoopInstaller/Nirsoft, 0
@@ -3457,7 +3458,7 @@ bucket/compresso.json, naderi/scoop-bucket, 1
 bucket/computerlock.json, DoveBoy/Apps, 1
 bucket/comrak.json, ScoopInstaller/Main, 1
 bucket/con-terminal-beta.json, ScoopInstaller/Versions, 1
-bucket/con-terminal.json, dodorz/scoop, 1
+bucket/con-terminal.json, batkiz/backit, 1
 bucket/conan.json, ScoopInstaller/Main, 1
 bucket/concat.json, DoveBoy/Apps, 1
 bucket/concfg.json, ScoopInstaller/Main, 1
@@ -3596,11 +3597,11 @@ bucket/cryfs.json, naderi/scoop-bucket, 1
 bucket/cryptomator-portapps.json, Velgus/Scoop-Portapps, 1
 bucket/cryptomator.json, ScoopInstaller/Extras, 1
 bucket/crystal.json, ScoopInstaller/Main, 1
-bucket/crystaldiskinfo-aoi-edition.json, chawyehsu/dorado, 0
+bucket/crystaldiskinfo-aoi-edition.json, DoveBoy/Apps, 0
 bucket/crystaldiskinfo-aoi.json, aoisummer/scoop-bucket, 0
 bucket/crystaldiskinfo-kureikei-edition.json, chawyehsu/dorado, 0
 bucket/crystaldiskinfo-kureikei.json, aoisummer/scoop-bucket, 0
-bucket/crystaldiskinfo-shizuku-edition.json, chawyehsu/dorado, 0
+bucket/crystaldiskinfo-shizuku-edition.json, DoveBoy/Apps, 0
 bucket/crystaldiskinfo-shizuku.json, aoisummer/scoop-bucket, 0
 bucket/crystaldiskinfo.json, ScoopInstaller/Extras, 0
 bucket/crystaldiskmark-aoi-edition.json, chawyehsu/dorado, 0
@@ -3730,7 +3731,7 @@ bucket/danske-mem-cleaner.json, couleur-tweak-tips/utils, 0
 bucket/dapr-cli.json, ScoopInstaller/Main, 1
 bucket/dark.json, ScoopInstaller/Main, 1
 bucket/darker.json, naderi/scoop-bucket, 1
-bucket/darkline.json, batkiz/backit, 1
+bucket/darkline.json, dodorz/scoop, 1
 bucket/darkplaces.json, Calinou/scoop-games, 0
 bucket/darktable-np.json, ScoopInstaller/Nonportable, 1
 bucket/darktable.json, ScoopInstaller/Extras, 1
@@ -5782,7 +5783,6 @@ bucket/iconsextract.json, kodybrown/scoop-nirsoft, 0
 bucket/iconv.json, ScoopInstaller/Main, 0
 bucket/iconview.json, ScoopInstaller/Extras, 0
 bucket/id3mtag.json, rasa/scoops, 1
-bucket/ida-free.json, ScoopInstaller/Extras, 0
 bucket/idcard-generator.json, DoveBoy/Apps, 1
 bucket/iddsampledriver-ge9-np.json, ScoopInstaller/Nonportable, 1
 bucket/idea-community.json, ScoopInstaller/Extras, 1
@@ -6371,7 +6371,7 @@ bucket/kondo.json, ScoopInstaller/Main, 1
 bucket/konsole-nightly.json, ScoopInstaller/Versions, 0
 bucket/konversation-nightly.json, ScoopInstaller/Versions, 0
 bucket/koodo-reader.json, ScoopInstaller/Extras, 0
-bucket/kook.json, chawyehsu/dorado, 0
+bucket/kook.json, seumsc/scoop-seu, 0
 bucket/kopia-cli.json, DoveBoy/Apps, 1
 bucket/kopia-rc.json, ScoopInstaller/Versions, 1
 bucket/kopia-ui-portable.json, DoveBoy/Apps, 1
@@ -8357,6 +8357,7 @@ bucket/paint.net-plugin-pyrochild.json, ScoopInstaller/Extras, 0
 bucket/paint.net.json, ScoopInstaller/Extras, 1
 bucket/paintball2.json, Calinou/scoop-games, 0
 bucket/painter.json, ScoopInstaller/Extras, 1
+bucket/pairfree.json, DoveBoy/Apps, 1
 bucket/paket.json, ScoopInstaller/Main, 1
 bucket/palemoon.json, ScoopInstaller/Extras, 0
 bucket/palworld-save-pal.json, cc713/ownscoop, 1
