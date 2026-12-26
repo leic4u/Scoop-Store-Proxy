@@ -2461,7 +2461,7 @@ bucket/arity.json, cderv/r-bucket, 1
 bucket/ark-cli.json, Weidows-projects/scoop-3rd, 1
 bucket/ark-smart-breeding.json, Calinou/scoop-games, 1
 bucket/ark.json, cderv/r-bucket, 1
-bucket/arke.json, hu3rror/scoop-muggle, 1
+bucket/arke.json, naderi/scoop-bucket, 1
 bucket/armadillo-key-tool.json, SayCV/scoop-cvp, 1
 bucket/armadillo-splicerebase.json, SayCV/scoop-cvp, 0
 bucket/armageddon.json, SayCV/scoop-cvp, 1
@@ -3731,7 +3731,7 @@ bucket/danske-mem-cleaner.json, couleur-tweak-tips/utils, 0
 bucket/dapr-cli.json, ScoopInstaller/Main, 1
 bucket/dark.json, ScoopInstaller/Main, 1
 bucket/darker.json, naderi/scoop-bucket, 1
-bucket/darkline.json, batkiz/backit, 1
+bucket/darkline.json, dodorz/scoop, 1
 bucket/darkplaces.json, Calinou/scoop-games, 0
 bucket/darktable-np.json, ScoopInstaller/Nonportable, 1
 bucket/darktable.json, ScoopInstaller/Extras, 1
@@ -7051,7 +7051,7 @@ bucket/mdloader.json, ScoopInstaller/Extras, 1
 bucket/mdlt.json, MCOfficer/scoop-bucket, 1
 bucket/mdnsview.json, ScoopInstaller/Nirsoft, 0
 bucket/mdq.json, ScoopInstaller/Main, 1
-bucket/mdr.json, dodorz/scoop, 1
+bucket/mdr.json, naderi/scoop-bucket, 1
 bucket/mdsilo.json, naderi/scoop-bucket, 1
 bucket/mdut-extend-release.json, ViCrack/scoop-bucket, 1
 bucket/mdut.json, ViCrack/scoop-bucket, 0
@@ -10934,7 +10934,7 @@ bucket/taiga-beta.json, ScoopInstaller/Versions, 1
 bucket/taiga.json, ScoopInstaller/Extras, 1
 bucket/tailblazer.json, ScoopInstaller/Extras, 1
 bucket/tailcat.json, ScoopInstaller/Main, 1
-bucket/tailremote.json, Weidows-projects/scoop-3rd, 1
+bucket/tailremote.json, dodorz/scoop, 1
 bucket/tailscale.json, ScoopInstaller/Extras, 1
 bucket/tailspin.json, ScoopInstaller/Main, 1
 bucket/tailwindcss.json, ScoopInstaller/Main, 1
@@ -12153,7 +12153,7 @@ bucket/winscp-full.json, jingyu9575/scoop-jingyu9575, 0
 bucket/winscp.json, ScoopInstaller/Extras, 0
 bucket/winscppwd.json, ygguorun/scoop-bucket, 1
 bucket/winscript-portable.json, DoveBoy/Apps, 1
-bucket/winscript.json, DoveBoy/Apps, 1
+bucket/winscript.json, naderi/scoop-bucket, 1
 bucket/winsetupfromusb.json, ScoopInstaller/Extras, 0
 bucket/winsetview.json, ScoopInstaller/Extras, 1
 bucket/winshell.json, naderi/scoop-bucket, 0
