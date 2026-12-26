@@ -9,7 +9,7 @@
   "architecture": {
     "64bit": {
       "url": "https://ghgo.xyz/https://github.com/guohuiyuan/go-music-dl/releases/download/v1.1.13/music-dl-desktop-rust-windows-amd64.zip",
-      "hash": "83a77a1f21cb6f7c466bee30911ad7e84c02759314b6a46229694da3feba2825"
+      "hash": "d7f83e1f7aabbe5d284579c489e9ad09d1fd20a695e466148df54599d03a3c36"
     }
   },
   "pre_install": "Get-ChildItem \"$dir\\music-dl-desktop*.exe\" | Rename-Item -NewName 'music-dl-desktop.exe'",

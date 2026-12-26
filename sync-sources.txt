@@ -3731,7 +3731,7 @@ bucket/danske-mem-cleaner.json, couleur-tweak-tips/utils, 0
 bucket/dapr-cli.json, ScoopInstaller/Main, 1
 bucket/dark.json, ScoopInstaller/Main, 1
 bucket/darker.json, naderi/scoop-bucket, 1
-bucket/darkline.json, dodorz/scoop, 1
+bucket/darkline.json, batkiz/backit, 1
 bucket/darkplaces.json, Calinou/scoop-games, 0
 bucket/darktable-np.json, ScoopInstaller/Nonportable, 1
 bucket/darktable.json, ScoopInstaller/Extras, 1
@@ -7132,7 +7132,7 @@ bucket/metastore.json, ScoopInstaller/Main, 1
 bucket/meteor.json, aliesbelik/poldi, 1
 bucket/metrogit.json, ScoopInstaller/Extras, 1
 bucket/mfgtools.json, ScoopInstaller/Main, 1
-bucket/mgba-dev.json, borger/scoop-emulators, 0
+bucket/mgba-dev.json, Calinou/scoop-games, 0
 bucket/mgba.json, Calinou/scoop-games, 1
 bucket/mgtv.json, DoveBoy/Apps, 0
 bucket/mhc2-dev.json, seumsc/scoop-seu, 1
@@ -11232,6 +11232,7 @@ bucket/tls_proxy.json, ViCrack/scoop-bucket, 1
 bucket/tlsx.json, aliesbelik/poldi, 1
 bucket/tmall-miao.json, DoveBoy/Apps, 1
 bucket/tmaze.json, Calinou/scoop-games, 1
+bucket/tmux-preview.json, ScoopInstaller/Versions, 1
 bucket/tockler.json, chawyehsu/dorado, 1
 bucket/todesk.json, amorphobia/siku, 0
 bucket/todo.txt-cli.json, dodorz/scoop, 1
