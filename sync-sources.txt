@@ -146,6 +146,7 @@ bucket/AnonymousPro-NF-Mono.json, matthewjberger/scoop-nerd-fonts, 1
 bucket/AnonymousPro-NF-Propo.json, matthewjberger/scoop-nerd-fonts, 1
 bucket/AnonymousPro-NF.json, matthewjberger/scoop-nerd-fonts, 1
 bucket/AntRenamer.json, dodorz/scoop, 0
+bucket/Antheia-MD.json, dodorz/scoop, 1
 bucket/AntiTwin.json, dodorz/scoop, 0
 bucket/Anuphan.json, matthewjberger/scoop-nerd-fonts, 0
 bucket/AnyBurn-Portable.json, ACooper81/scoop-apps, 0
@@ -631,6 +632,7 @@ bucket/FocusNote.json, dodorz/scoop, 0
 bucket/FocusWriter.json, dodorz/scoop, 0
 bucket/FolderMonitor-Portable.json, ACooper81/scoop-apps, 0
 bucket/Folderis.json, dodorz/scoop, 1
+bucket/Folio-Flow.json, dodorz/scoop, 1
 bucket/Font-Awesome-Free.json, leic4u/Scoop-Store, 1
 bucket/Font-Awesome.json, matthewjberger/scoop-nerd-fonts, 1
 bucket/FontMod.json, ygguorun/scoop-bucket, 1
@@ -907,6 +909,7 @@ bucket/KindleSend.json, kkzzhizhou/scoop-zapps, 1
 bucket/KindleUnpack.json, kkzzhizhou/scoop-zapps, 1
 bucket/KitX.json, Weidows-projects/scoop-3rd, 1
 bucket/Klee-One.json, matthewjberger/scoop-nerd-fonts, 0
+bucket/Knora-One.json, dodorz/scoop, 0
 bucket/KoHo.json, matthewjberger/scoop-nerd-fonts, 0
 bucket/KoboldCpp-Portable.json, ACooper81/scoop-apps, 1
 bucket/Kodchasan.json, matthewjberger/scoop-nerd-fonts, 0
@@ -1003,7 +1006,7 @@ bucket/MPlus-NF-Mono.json, matthewjberger/scoop-nerd-fonts, 1
 bucket/MPlus-NF-Propo.json, matthewjberger/scoop-nerd-fonts, 1
 bucket/MPlus-NF.json, matthewjberger/scoop-nerd-fonts, 1
 bucket/MSEdgeRedirect-Portable.json, ACooper81/scoop-apps, 1
-bucket/MSIME.json, cc713/ownscoop, 1
+bucket/MSIME.json, Weidows-projects/scoop-3rd, 1
 bucket/MTool.json, cc713/ownscoop, 0
 bucket/MaaNTE.json, Weidows-projects/scoop-3rd, 1
 bucket/MadEdit-mod.json, dodorz/scoop, 0
@@ -3731,7 +3734,7 @@ bucket/danske-mem-cleaner.json, couleur-tweak-tips/utils, 0
 bucket/dapr-cli.json, ScoopInstaller/Main, 1
 bucket/dark.json, ScoopInstaller/Main, 1
 bucket/darker.json, naderi/scoop-bucket, 1
-bucket/darkline.json, dodorz/scoop, 1
+bucket/darkline.json, batkiz/backit, 1
 bucket/darkplaces.json, Calinou/scoop-games, 0
 bucket/darktable-np.json, ScoopInstaller/Nonportable, 1
 bucket/darktable.json, ScoopInstaller/Extras, 1
@@ -7721,7 +7724,7 @@ bucket/netcoredbg.json, ScoopInstaller/Main, 1
 bucket/neteasemusic-cvp.json, SayCV/scoop-cvp, 1
 bucket/neteasemusic.json, chawyehsu/dorado, 0
 bucket/neteasepopo.json, kkzzhizhou/scoop-zapps, 0
-bucket/neteaseuu.json, DoveBoy/Apps, 0
+bucket/neteaseuu.json, chawyehsu/dorado, 0
 bucket/neteaseuuvoice.json, chawyehsu/dorado, 0
 bucket/netfetch.json, aliesbelik/poldi, 1
 bucket/netflix-verify.json, ygguorun/scoop-bucket, 1
@@ -10934,7 +10937,7 @@ bucket/taiga-beta.json, ScoopInstaller/Versions, 1
 bucket/taiga.json, ScoopInstaller/Extras, 1
 bucket/tailblazer.json, ScoopInstaller/Extras, 1
 bucket/tailcat.json, ScoopInstaller/Main, 1
-bucket/tailremote.json, dodorz/scoop, 1
+bucket/tailremote.json, Weidows-projects/scoop-3rd, 1
 bucket/tailscale.json, ScoopInstaller/Extras, 1
 bucket/tailspin.json, ScoopInstaller/Main, 1
 bucket/tailwindcss.json, ScoopInstaller/Main, 1
