@@ -1006,7 +1006,7 @@ bucket/MPlus-NF-Mono.json, matthewjberger/scoop-nerd-fonts, 1
 bucket/MPlus-NF-Propo.json, matthewjberger/scoop-nerd-fonts, 1
 bucket/MPlus-NF.json, matthewjberger/scoop-nerd-fonts, 1
 bucket/MSEdgeRedirect-Portable.json, ACooper81/scoop-apps, 1
-bucket/MSIME.json, cc713/ownscoop, 1
+bucket/MSIME.json, Weidows-projects/scoop-3rd, 1
 bucket/MTool.json, cc713/ownscoop, 0
 bucket/MaaNTE.json, Weidows-projects/scoop-3rd, 1
 bucket/MadEdit-mod.json, dodorz/scoop, 0
@@ -1270,6 +1270,7 @@ bucket/OpenScienceDesktop.json, dodorz/scoop, 1
 bucket/OpenSearcher.json, dodorz/scoop, 1
 bucket/OpenShellMenu-Install.json, ACooper81/scoop-apps, 1
 bucket/OpenWorker.json, dodorz/scoop, 1
+bucket/Opensky.json, dodorz/scoop, 1
 bucket/Opera-Portable.json, ACooper81/scoop-apps, 0
 bucket/OperaBeta-Portable.json, ACooper81/scoop-apps, 0
 bucket/OperaDeveloper-Portable.json, ACooper81/scoop-apps, 0
@@ -2255,6 +2256,7 @@ bucket/aircrack-ng.json, ScoopInstaller/Extras, 0
 bucket/airdroid.json, ScoopInstaller/Extras, 0
 bucket/akelpad.json, ScoopInstaller/Extras, 0
 bucket/akochan-reviewer.json, ygguorun/scoop-bucket, 1
+bucket/akproxy.json, batkiz/backit, 1
 bucket/aks-engine.json, ScoopInstaller/Main, 1
 bucket/alacritty-graphics.json, Deide/deide-bucket, 1
 bucket/alacritty-portable.json, naderi/scoop-bucket, 1
@@ -2466,7 +2468,7 @@ bucket/arity.json, cderv/r-bucket, 1
 bucket/ark-cli.json, Weidows-projects/scoop-3rd, 1
 bucket/ark-smart-breeding.json, Calinou/scoop-games, 1
 bucket/ark.json, cderv/r-bucket, 1
-bucket/arke.json, naderi/scoop-bucket, 1
+bucket/arke.json, hu3rror/scoop-muggle, 1
 bucket/armadillo-key-tool.json, SayCV/scoop-cvp, 1
 bucket/armadillo-splicerebase.json, SayCV/scoop-cvp, 0
 bucket/armageddon.json, SayCV/scoop-cvp, 1
@@ -3460,7 +3462,7 @@ bucket/compresso.json, naderi/scoop-bucket, 1
 bucket/computerlock.json, DoveBoy/Apps, 1
 bucket/comrak.json, ScoopInstaller/Main, 1
 bucket/con-terminal-beta.json, ScoopInstaller/Versions, 1
-bucket/con-terminal.json, batkiz/backit, 1
+bucket/con-terminal.json, dodorz/scoop, 1
 bucket/conan.json, ScoopInstaller/Main, 1
 bucket/concat.json, DoveBoy/Apps, 1
 bucket/concfg.json, ScoopInstaller/Main, 1
@@ -3734,7 +3736,7 @@ bucket/danske-mem-cleaner.json, couleur-tweak-tips/utils, 0
 bucket/dapr-cli.json, ScoopInstaller/Main, 1
 bucket/dark.json, ScoopInstaller/Main, 1
 bucket/darker.json, naderi/scoop-bucket, 1
-bucket/darkline.json, batkiz/backit, 1
+bucket/darkline.json, dodorz/scoop, 1
 bucket/darkplaces.json, Calinou/scoop-games, 0
 bucket/darktable-np.json, ScoopInstaller/Nonportable, 1
 bucket/darktable.json, ScoopInstaller/Extras, 1
@@ -4078,7 +4080,7 @@ bucket/dottorrent-gui.json, ScoopInstaller/Extras, 1
 bucket/dottrace-api.json, ScoopInstaller/Main, 0
 bucket/dottrace-clt.json, ScoopInstaller/Main, 0
 bucket/dottrace.json, ScoopInstaller/Extras, 0
-bucket/doubao.json, akirco/aki-apps, 1
+bucket/doubao.json, dodorz/scoop, 0
 bucket/double-finder.json, amorphobia/siku, 0
 bucket/doublecmd-beta.json, ScoopInstaller/Versions, 0
 bucket/doublecmd.json, ScoopInstaller/Extras, 0
@@ -4171,7 +4173,7 @@ bucket/dualmonitortaskbar.json, ScoopInstaller/Extras, 0
 bucket/duck.json, chawyehsu/dorado, 0
 bucket/duckdb.json, ScoopInstaller/Main, 1
 bucket/duckdns.json, ScoopInstaller/Extras, 1
-bucket/duckstation-preview.json, Calinou/scoop-games, 1
+bucket/duckstation-preview.json, borger/scoop-emulators, 1
 bucket/duckstation.json, Calinou/scoop-games, 1
 bucket/dudesuite.json, ViCrack/scoop-bucket, 1
 bucket/duelyst.json, Calinou/scoop-games, 1
@@ -6651,7 +6653,7 @@ bucket/librecad.json, ScoopInstaller/Extras, 1
 bucket/libredb-studio.json, ScoopInstaller/Extras, 1
 bucket/libreget-cli.json, DoveBoy/Apps, 1
 bucket/libreget-portable.json, DoveBoy/Apps, 1
-bucket/libreget.json, DoveBoy/Apps, 1
+bucket/libreget.json, ScoopInstaller/Extras, 1
 bucket/librehardwaremonitor-avalonia-nightly.json, ScoopInstaller/Versions, 0
 bucket/librehardwaremonitor-dotnet10-nightly.json, ScoopInstaller/Versions, 0
 bucket/librehardwaremonitor-dotnet10.json, ScoopInstaller/Versions, 1
@@ -7426,7 +7428,7 @@ bucket/moosync.json, ScoopInstaller/Extras, 1
 bucket/mootool-electron-portable.json, DoveBoy/Apps, 1
 bucket/mootool-electron.json, DoveBoy/Apps, 1
 bucket/mootool-portable.json, DoveBoy/Apps, 1
-bucket/mootool.json, DoveBoy/Apps, 1
+bucket/mootool.json, ViCrack/scoop-bucket, 1
 bucket/mosdns-cn.json, chawyehsu/dorado, 1
 bucket/mosdns.json, chawyehsu/dorado, 1
 bucket/mosh-client.json, ScoopInstaller/Main, 1
@@ -7609,7 +7611,7 @@ bucket/mvndaemon.json, ScoopInstaller/Main, 0
 bucket/mweather.json, ScoopInstaller/Nirsoft, 0
 bucket/mycomputermanager.json, DoveBoy/Apps, 1
 bucket/mycrypto.json, chawyehsu/dorado, 1
-bucket/mydouyin.json, DoveBoy/Apps, 1
+bucket/mydouyin.json, hu3rror/scoop-muggle, 1
 bucket/myeventviewer.json, ScoopInstaller/Nirsoft, 0
 bucket/mygo-music.json, batkiz/backit, 1
 bucket/mylastsearch.json, ScoopInstaller/Nirsoft, 0
@@ -8437,7 +8439,7 @@ bucket/pcregrep.json, ScoopInstaller/Main, 0
 bucket/pcstory.json, Weidows-projects/scoop-3rd, 0
 bucket/pcsx2-avx2-qt.json, hermanjustnu/scoop-emulators, 1
 bucket/pcsx2-avx2-vxwidgets.json, hermanjustnu/scoop-emulators, 1
-bucket/pcsx2-dev.json, borger/scoop-emulators, 1
+bucket/pcsx2-dev.json, Calinou/scoop-games, 1
 bucket/pcsx2-sse4-qt.json, hermanjustnu/scoop-emulators, 1
 bucket/pcsx2-sse4-vxwidgets.json, hermanjustnu/scoop-emulators, 1
 bucket/pcsx2.json, Deide/deide-bucket, 1
@@ -9162,7 +9164,7 @@ bucket/powertoys-np.json, ScoopInstaller/Nonportable, 1
 bucket/powertoys.json, ScoopInstaller/Extras, 1
 bucket/pping.json, wzv5/ScoopBucket, 1
 bucket/ppink.json, ScoopInstaller/Extras, 1
-bucket/ppsspp-dev.json, borger/scoop-emulators, 0
+bucket/ppsspp-dev.json, Calinou/scoop-games, 0
 bucket/ppsspp.json, Calinou/scoop-games, 0
 bucket/praat.json, ScoopInstaller/Extras, 1
 bucket/pragtical-rolling.json, ScoopInstaller/Versions, 1
@@ -10939,7 +10941,7 @@ bucket/taiga-beta.json, ScoopInstaller/Versions, 1
 bucket/taiga.json, ScoopInstaller/Extras, 1
 bucket/tailblazer.json, ScoopInstaller/Extras, 1
 bucket/tailcat.json, ScoopInstaller/Main, 1
-bucket/tailremote.json, Weidows-projects/scoop-3rd, 1
+bucket/tailremote.json, ScoopInstaller/Extras, 1
 bucket/tailscale.json, ScoopInstaller/Extras, 1
 bucket/tailspin.json, ScoopInstaller/Main, 1
 bucket/tailwindcss.json, ScoopInstaller/Main, 1
