@@ -3464,7 +3464,7 @@ bucket/compresso.json, naderi/scoop-bucket, 1
 bucket/computerlock.json, DoveBoy/Apps, 1
 bucket/comrak.json, ScoopInstaller/Main, 1
 bucket/con-terminal-beta.json, ScoopInstaller/Versions, 1
-bucket/con-terminal.json, dodorz/scoop, 1
+bucket/con-terminal.json, batkiz/backit, 1
 bucket/conan.json, ScoopInstaller/Main, 1
 bucket/concat.json, DoveBoy/Apps, 1
 bucket/concfg.json, ScoopInstaller/Main, 1
@@ -3739,7 +3739,7 @@ bucket/daozai.json, DoveBoy/Apps, 1
 bucket/dapr-cli.json, ScoopInstaller/Main, 1
 bucket/dark.json, ScoopInstaller/Main, 1
 bucket/darker.json, naderi/scoop-bucket, 1
-bucket/darkline.json, dodorz/scoop, 1
+bucket/darkline.json, batkiz/backit, 1
 bucket/darkplaces.json, Calinou/scoop-games, 0
 bucket/darktable-np.json, ScoopInstaller/Nonportable, 1
 bucket/darktable.json, ScoopInstaller/Extras, 1
@@ -4083,7 +4083,7 @@ bucket/dottorrent-gui.json, ScoopInstaller/Extras, 1
 bucket/dottrace-api.json, ScoopInstaller/Main, 0
 bucket/dottrace-clt.json, ScoopInstaller/Main, 0
 bucket/dottrace.json, ScoopInstaller/Extras, 0
-bucket/doubao.json, akirco/aki-apps, 1
+bucket/doubao.json, dodorz/scoop, 0
 bucket/double-finder.json, amorphobia/siku, 0
 bucket/doublecmd-beta.json, ScoopInstaller/Versions, 0
 bucket/doublecmd.json, ScoopInstaller/Extras, 0
@@ -4324,7 +4324,7 @@ bucket/elixir.json, ScoopInstaller/Main, 0
 bucket/elm.json, ScoopInstaller/Main, 1
 bucket/elvish.json, ScoopInstaller/Main, 0
 bucket/elyoffice.json, batkiz/backit, 1
-bucket/elyterminal.json, dodorz/scoop, 1
+bucket/elyterminal.json, batkiz/backit, 1
 bucket/emacs-k.json, kiennq/scoop-misc, 1
 bucket/emacs-lsp-booster.json, kiennq/scoop-misc, 1
 bucket/emacs-pretest.json, iquiw/scoop-bucket, 0
@@ -4349,6 +4349,7 @@ bucket/emeditor-random-keygen.json, DoveBoy/Apps, 0
 bucket/emeditor.json, ScoopInstaller/Extras, 0
 bucket/emet.json, rasa/scoops, 0
 bucket/emitter.json, ScoopInstaller/Main, 1
+bucket/emmylua-analyzer-rust.json, ScoopInstaller/Main, 1
 bucket/empty-recycle-bin.json, ScoopInstaller/Main, 1
 bucket/emscripten.json, ScoopInstaller/Main, 1
 bucket/emule-community.json, ScoopInstaller/Extras, 1
@@ -4985,6 +4986,7 @@ bucket/gallery-dl-nightly.json, ScoopInstaller/Versions, 1
 bucket/gallery-dl-py.json, TheRandomLabs/Scoop-Python, 1
 bucket/gallery-dl.json, ScoopInstaller/Main, 0
 bucket/gallery-dlCLI-Portable.json, ACooper81/scoop-apps, 1
+bucket/gam.json, ScoopInstaller/Main, 1
 bucket/game-backup-monitor.json, Calinou/scoop-games, 1
 bucket/game-editor.json, ScoopInstaller/Extras, 0
 bucket/gameboosthd.json, ScoopInstaller/Main, 0
@@ -7686,7 +7688,7 @@ bucket/neat-converter.json, hu3rror/scoop-muggle, 0
 bucket/neat-reader.json, hu3rror/scoop-muggle, 0
 bucket/neatdownloadmanager.json, ScoopInstaller/Extras, 0
 bucket/neatreader.json, echoiron/echo-scoop, 0
-bucket/nebula.json, HUMORCE/nuke, 1
+bucket/nebula.json, ScoopInstaller/Main, 1
 bucket/nectarlink-pre.json, DoveBoy/Apps, 1
 bucket/nectarlink.json, DoveBoy/Apps, 1
 bucket/neeview.json, ScoopInstaller/Extras, 1
@@ -9884,7 +9886,7 @@ bucket/routedns.json, brian6932/dank-scoop, 0
 bucket/routerpassview.json, ScoopInstaller/Nirsoft, 0
 bucket/rovr.json, aliesbelik/poldi, 1
 bucket/rozi.json, iquiw/scoop-bucket, 1
-bucket/rpcs3.json, borger/scoop-emulators, 1
+bucket/rpcs3.json, Calinou/scoop-games, 1
 bucket/rpgm-decrypt.json, cc713/ownscoop, 1
 bucket/rpgmdec.json, cc713/ownscoop, 1
 bucket/rpi.json, dodorz/scoop, 1
