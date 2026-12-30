@@ -2351,7 +2351,7 @@ bucket/anime4k-glsl.json, brian6932/dank-scoop, 1
 bucket/anime4kcpp-cli.json, seumsc/scoop-seu, 1
 bucket/animeko-alpha.json, hu3rror/scoop-muggle, 1
 bucket/animeko-pre.json, DoveBoy/Apps, 1
-bucket/animeko.json, chawyehsu/dorado, 1
+bucket/animeko.json, Weidows-projects/scoop-3rd, 1
 bucket/anki-np.json, ScoopInstaller/Nonportable, 1
 bucket/anki-with-sync.json, kkzzhizhou/scoop-zapps, 1
 bucket/anki.json, ScoopInstaller/Extras, 1
@@ -2795,7 +2795,7 @@ bucket/bili23-downloader.json, ScoopInstaller/Extras, 1
 bucket/biliTickerBuy.json, Weidows-projects/scoop-3rd, 1
 bucket/bilibili-backup.json, Weidows-projects/scoop-3rd, 1
 bucket/bilibili-desktop.json, amorphobia/siku, 0
-bucket/bilibili-livehime.json, chawyehsu/dorado, 0
+bucket/bilibili-livehime.json, akirco/aki-apps, 0
 bucket/bilibili-manga-downloader.json, DoveBoy/Apps, 1
 bucket/bilibili-toolkit.json, batkiz/backit, 1
 bucket/bilibili.json, chawyehsu/dorado, 0
@@ -3464,7 +3464,7 @@ bucket/compresso.json, naderi/scoop-bucket, 1
 bucket/computerlock.json, DoveBoy/Apps, 1
 bucket/comrak.json, ScoopInstaller/Main, 1
 bucket/con-terminal-beta.json, ScoopInstaller/Versions, 1
-bucket/con-terminal.json, batkiz/backit, 1
+bucket/con-terminal.json, dodorz/scoop, 1
 bucket/conan.json, ScoopInstaller/Main, 1
 bucket/concat.json, DoveBoy/Apps, 1
 bucket/concfg.json, ScoopInstaller/Main, 1
@@ -4324,7 +4324,7 @@ bucket/elixir.json, ScoopInstaller/Main, 0
 bucket/elm.json, ScoopInstaller/Main, 1
 bucket/elvish.json, ScoopInstaller/Main, 0
 bucket/elyoffice.json, batkiz/backit, 1
-bucket/elyterminal.json, batkiz/backit, 1
+bucket/elyterminal.json, dodorz/scoop, 1
 bucket/emacs-k.json, kiennq/scoop-misc, 1
 bucket/emacs-lsp-booster.json, kiennq/scoop-misc, 1
 bucket/emacs-pretest.json, iquiw/scoop-bucket, 0
@@ -7085,7 +7085,7 @@ bucket/mednafen.json, ScoopInstaller/Extras, 0
 bucket/mednaffe.json, Calinou/scoop-games, 1
 bucket/meetily.json, Weidows-projects/scoop-3rd, 1
 bucket/megaanticheat.json, Calinou/scoop-games, 1
-bucket/megabasterd.json, ScoopInstaller/Extras, 1
+bucket/megabasterd2.json, ScoopInstaller/Extras, 1
 bucket/megacmd.json, ScoopInstaller/Main, 0
 bucket/megaglest.json, Calinou/scoop-games, 1
 bucket/megamek-dev.json, Calinou/scoop-games, 1
@@ -9884,7 +9884,7 @@ bucket/routedns.json, brian6932/dank-scoop, 0
 bucket/routerpassview.json, ScoopInstaller/Nirsoft, 0
 bucket/rovr.json, aliesbelik/poldi, 1
 bucket/rozi.json, iquiw/scoop-bucket, 1
-bucket/rpcs3.json, Calinou/scoop-games, 1
+bucket/rpcs3.json, borger/scoop-emulators, 1
 bucket/rpgm-decrypt.json, cc713/ownscoop, 1
 bucket/rpgmdec.json, cc713/ownscoop, 1
 bucket/rpi.json, dodorz/scoop, 1
