@@ -1,34 +1,22 @@
 {
-  "version": "1.10.2",
-  "description": "Native PDF reader and editor with OCR, annotation tools and a command-line interface.",
+  "version": "1.10.3",
+  "description": "A free, native PDF reader and editor with markup, forms, signing, page editing and offline OCR",
   "homepage": "https://anoma.ly/darkline/",
-  "license": "Apache-2.0 OR MIT",
+  "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": [
-        "https://ghgo.xyz/https://github.com/anomalyco/darkline/releases/download/v1.10.2/darkline-1.10.2-windows-x64-portable.exe#/Darkline-Portable.exe",
-        "https://ghgo.xyz/https://github.com/anomalyco/darkline/releases/download/v1.10.2/darkline-1.10.2-windows-x64.exe#/darkline.exe"
-      ],
-      "hash": [
-        "eef627afcfca73ea687e06377f4c584f61d7571075748411f7f8bbb1a7114996",
-        "40381eaddf5ba6312ab32038888075309173dfe08855a04d3f62b2dd24b1665d"
-      ]
+      "url": "https://ghgo.xyz/https://github.com/anomalyco/darkline/releases/download/v1.10.3/darkline-1.10.3-windows-x64-portable.exe#/Darkline.exe",
+      "hash": "7436ba3e04f5b3149d7e46b368a2d0c7cd9203ab45a0cf62ecfea32e8040e1ea"
     },
     "arm64": {
-      "url": [
-        "https://ghgo.xyz/https://github.com/anomalyco/darkline/releases/download/v1.10.2/darkline-1.10.2-windows-arm64-portable.exe#/Darkline-Portable.exe",
-        "https://ghgo.xyz/https://github.com/anomalyco/darkline/releases/download/v1.10.2/darkline-1.10.2-windows-arm64.exe#/darkline.exe"
-      ],
-      "hash": [
-        "732852d393bcc10df69b14c4784c2494365a769174012a54df0db0c72b4f439d",
-        "db1dc3e915b3e2d36d422d7153a87f4af98819d04e1a26abdab37bf980bf0376"
-      ]
+      "url": "https://ghgo.xyz/https://github.com/anomalyco/darkline/releases/download/v1.10.3/darkline-1.10.3-windows-arm64-portable.exe#/Darkline.exe",
+      "hash": "b5024085ca94d17bf0f4d5ce4bb72a67e40243389a74633b79f95174b19a84d9"
     }
   },
-  "bin": "darkline.exe",
+  "bin": "Darkline.exe",
   "shortcuts": [
     [
-      "Darkline-Portable.exe",
+      "Darkline.exe",
       "Darkline"
     ]
   ],
@@ -38,20 +26,19 @@
   "autoupdate": {
     "architecture": {
       "64bit": {
-        "url": [
-          "https://ghgo.xyz/https://github.com/anomalyco/darkline/releases/download/v$version/darkline-$version-windows-x64-portable.exe#/Darkline-Portable.exe",
-          "https://ghgo.xyz/https://github.com/anomalyco/darkline/releases/download/v$version/darkline-$version-windows-x64.exe#/darkline.exe"
-        ]
+        "url": "https://ghgo.xyz/https://github.com/anomalyco/darkline/releases/download/v$version/darkline-$version-windows-x64-portable.exe#/Darkline.exe",
+        "hash": {
+          "url": "https://ghgo.xyz/https://github.com/anomalyco/darkline/releases/download/v$version/manifest-desktop.json",
+          "jsonpath": "$.release.targets['windows-x64-portable'].sha256"
+        }
       },
       "arm64": {
-        "url": [
-          "https://ghgo.xyz/https://github.com/anomalyco/darkline/releases/download/v$version/darkline-$version-windows-arm64-portable.exe#/Darkline-Portable.exe",
-          "https://ghgo.xyz/https://github.com/anomalyco/darkline/releases/download/v$version/darkline-$version-windows-arm64.exe#/darkline.exe"
-        ]
+        "url": "https://ghgo.xyz/https://github.com/anomalyco/darkline/releases/download/v$version/darkline-$version-windows-arm64-portable.exe#/Darkline.exe",
+        "hash": {
+          "url": "https://ghgo.xyz/https://github.com/anomalyco/darkline/releases/download/v$version/manifest-desktop.json",
+          "jsonpath": "$.release.targets['windows-arm64-portable'].sha256"
+        }
       }
-    },
-    "hash": {
-      "url": "$baseurl/SHA256SUMS"
     }
   }
 }
