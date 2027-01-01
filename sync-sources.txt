@@ -178,7 +178,6 @@ bucket/AssRocket.json, leic4u/Scoop-Store, 1
 bucket/AssetStudioMod.json, NyaMisty/scoop_bucket_misty, 1
 bucket/AssetStudioModCLI.json, NyaMisty/scoop_bucket_misty, 1
 bucket/AstroNvim.json, dodorz/scoop, 0
-bucket/Astroterm.json, dodorz/scoop, 1
 bucket/AsusDeviceDiscovery-ManualInstall.json, ACooper81/scoop-apps, 0
 bucket/AtkinsonHyperlegibleMono-NF-Mono.json, matthewjberger/scoop-nerd-fonts, 1
 bucket/AtkinsonHyperlegibleMono-NF-Propo.json, matthewjberger/scoop-nerd-fonts, 1
@@ -2501,6 +2500,7 @@ bucket/assimp3.json, ScoopInstaller/Versions, 1
 bucket/assume-role.json, ScoopInstaller/Extras, 1
 bucket/ast-grep.json, ScoopInstaller/Main, 1
 bucket/astrogrep.json, ScoopInstaller/Extras, 1
+bucket/astroterm.json, ScoopInstaller/Main, 1
 bucket/astyle.json, ScoopInstaller/Main, 0
 bucket/asuite.json, ScoopInstaller/Extras, 0
 bucket/atac.json, ScoopInstaller/Main, 1
@@ -3738,7 +3738,7 @@ bucket/daozai.json, DoveBoy/Apps, 1
 bucket/dapr-cli.json, ScoopInstaller/Main, 1
 bucket/dark.json, ScoopInstaller/Main, 1
 bucket/darker.json, naderi/scoop-bucket, 1
-bucket/darkline.json, dodorz/scoop, 1
+bucket/darkline.json, batkiz/backit, 1
 bucket/darkplaces.json, Calinou/scoop-games, 0
 bucket/darktable-np.json, ScoopInstaller/Nonportable, 1
 bucket/darktable.json, ScoopInstaller/Extras, 1
@@ -4271,7 +4271,6 @@ bucket/edge-portable-dev.json, naderi/scoop-bucket, 0
 bucket/edge-portable.json, naderi/scoop-bucket, 0
 bucket/edge.json, echoiron/echo-scoop, 0
 bucket/edgecookiesview.json, ScoopInstaller/Nirsoft, 0
-bucket/edgedb.json, ScoopInstaller/Main, 0
 bucket/edgedriver-canary.json, ScoopInstaller/Versions, 0
 bucket/edgedriver-dev.json, ScoopInstaller/Versions, 0
 bucket/edgedriver-legacy.json, ScoopInstaller/Versions, 0
@@ -7442,7 +7441,6 @@ bucket/mosdns-cn.json, chawyehsu/dorado, 1
 bucket/mosdns.json, chawyehsu/dorado, 1
 bucket/mosh-client.json, ScoopInstaller/Main, 1
 bucket/mosquitto.json, ScoopInstaller/Main, 0
-bucket/motrix-next.json, ScoopInstaller/Extras, 1
 bucket/motrix-pre.json, ScoopInstaller/Versions, 1
 bucket/motrix.json, ScoopInstaller/Extras, 1
 bucket/motty.json, ScoopInstaller/Extras, 1
@@ -7478,7 +7476,6 @@ bucket/mpg123.json, ScoopInstaller/Main, 0
 bucket/mplayer.json, ScoopInstaller/Extras, 0
 bucket/mpls.json, ScoopInstaller/Extras, 1
 bucket/mpress.json, ScoopInstaller/Extras, 1
-bucket/mprocs.json, ScoopInstaller/Main, 1
 bucket/mps-dcdcdesigner.json, SayCV/scoop-cvp, 0
 bucket/mps-eap.json, ScoopInstaller/Versions, 1
 bucket/mps-virtual-bench-pro.json, SayCV/scoop-cvp, 0
@@ -11763,7 +11760,7 @@ bucket/visualboyadvance-m.json, Calinou/scoop-games, 1
 bucket/visualc.json, ScoopInstaller/Extras, 0
 bucket/visualgdb.json, SayCV/scoop-cvp, 0
 bucket/visualvm.json, ScoopInstaller/Java, 1
-bucket/vita3k.json, borger/scoop-emulators, 1
+bucket/vita3k.json, Calinou/scoop-games, 1
 bucket/vitomu.json, ScoopInstaller/Extras, 1
 bucket/vitrite.json, ScoopInstaller/Extras, 0
 bucket/viu.json, dodorz/scoop, 1
