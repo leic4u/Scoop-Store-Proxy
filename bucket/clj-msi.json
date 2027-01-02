@@ -1,5 +1,5 @@
 {
-  "version": "1.12.8.1691",
+  "version": "1.12.8.1698",
   "description": "Use `clj-deps`. Clojure installation from a MSI package",
   "homepage": "https://clojure.org",
   "license": "EPL-1.0",
@@ -11,8 +11,8 @@
       "java/oraclejdk"
     ]
   },
-  "url": "https://ghgo.xyz/https://github.com/casselc/clj-msi/releases/download/v1.12.8.1691/clojure-1.12.8.1691.msi",
-  "hash": "915d2ff392977911ce7bcde26550865b48e965da02ee72ff801efebd7768d4f0",
+  "url": "https://ghgo.xyz/https://github.com/casselc/clj-msi/releases/download/v1.12.8.1698/clojure-1.12.8.1698.msi",
+  "hash": "5a8e75465601fcf5b1ced0a4eee6ff72ce64662932630b6a3d9c2889ab47dab4",
   "pre_install": [
     "Move-Item \"$dir\\PFiles\\clojure\\*\" \"$dir\\\"",
     "Remove-Item \"$dir\\PFiles\" -Force -Recurse"

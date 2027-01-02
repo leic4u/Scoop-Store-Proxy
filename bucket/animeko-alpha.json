@@ -1,12 +1,12 @@
 {
-  "version": "6.6.0-beta01",
+  "version": "6.7.0-alpha01",
   "description": "One-stop online barrage drama tracking platform",
   "homepage": "https://github.com/open-ani/animeko",
   "license": "GPL-3.0-only",
   "architecture": {
     "64bit": {
-      "url": "https://ghgo.xyz/https://github.com/open-ani/animeko/releases/download/v6.6.0-beta01/ani-6.6.0-beta01-windows-x86_64.zip",
-      "hash": "b9639ffdb1faa1ef75485dc08f671df810f0d4221e0aabcecc5706491d904706",
+      "url": "https://ghgo.xyz/https://github.com/open-ani/animeko/releases/download/v6.7.0-alpha01/ani-6.7.0-alpha01-windows-x86_64.zip",
+      "hash": "b0bb565407fca1fe6dbc07b8bf289ad67c1ad2196d408b35a8e8432f394723bf",
       "extract_dir": "Ani"
     }
   },

@@ -1,5 +1,5 @@
 {
-  "version": "0.10.0",
+  "version": "0.11.0",
   "description": "Native HTTP API client built with Rust and GPUI",
   "homepage": "https://github.com/vicanso/cyberapi",
   "license": "Apache-2.0",
@@ -9,11 +9,11 @@
   ],
   "architecture": {
     "64bit": {
-      "url": "https://ghgo.xyz/https://github.com/vicanso/cyberapi/releases/download/v0.10.0/cyberapi-0.10.0-x86_64-pc-windows-msvc.zip",
-      "hash": "798fd611be0f20f4ad8613faa38f799af4cbc299b2489f0102949c2615680a2f"
+      "url": "https://ghgo.xyz/https://github.com/vicanso/cyberapi/releases/download/v0.11.0/cyberapi-0.11.0-x86_64-pc-windows-msvc.zip",
+      "hash": "c0d10f20a540460d28c7ff81bef0fadfbda78b955cafab1f8a96c6c21e9fc95e"
     }
   },
-  "extract_dir": "cyberapi-0.10.0-x86_64-pc-windows-msvc",
+  "extract_dir": "cyberapi-0.11.0-x86_64-pc-windows-msvc",
   "shortcuts": [
     [
       "cyberapi.exe",

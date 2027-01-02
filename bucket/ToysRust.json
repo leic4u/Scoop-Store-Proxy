@@ -1,0 +1,41 @@
+{
+  "version": "0.8.2",
+  "description": "A lightweight, drop-in replacement for Microsoft PowerToys, written in Rust: 42 Windows utilities in one tiny process.",
+  "homepage": "https://toysrust.iagoestevez.com/",
+  "license": "MIT",
+  "architecture": {
+    "64bit": {
+      "url": "https://ghgo.xyz/https://github.com/iagoesteevezz/toysRust/releases/download/v0.8.2/toysrust-0.8.2-x64.exe#/toysrust.exe",
+      "hash": "d56a35b9003a854b649253cb4d5aeca295027250f508ef1b567613c1e259e2d8"
+    },
+    "arm64": {
+      "url": "https://ghgo.xyz/https://github.com/iagoesteevezz/toysRust/releases/download/v0.8.2/toysrust-0.8.2-arm64.exe#/toysrust.exe",
+      "hash": "4380e0648cfd00972a3347f9a1050769d2fedc62e98ab14be0126a52f6f0e199"
+    }
+  },
+  "bin": "toysrust.exe",
+  "shortcuts": [
+    [
+      "toysrust.exe",
+      "ToysRust"
+    ]
+  ],
+  "notes": [
+    "Requires 64-bit Windows 11; close PowerToys before running ToysRust.",
+    "Settings are shared with PowerToys in %LOCALAPPDATA%\\Microsoft\\PowerToys.",
+    "Run 'toysrust.exe --install --quiet' to register a per-user installation, or enable Portable mode in Settings > Backup and restore."
+  ],
+  "checkver": {
+    "github": "https://github.com/iagoesteevezz/toysRust"
+  },
+  "autoupdate": {
+    "architecture": {
+      "64bit": {
+        "url": "https://ghgo.xyz/https://github.com/iagoesteevezz/toysRust/releases/download/v$version/toysrust-$version-x64.exe#/toysrust.exe"
+      },
+      "arm64": {
+        "url": "https://ghgo.xyz/https://github.com/iagoesteevezz/toysRust/releases/download/v$version/toysrust-$version-arm64.exe#/toysrust.exe"
+      }
+    }
+  }
+}

@@ -1,13 +1,13 @@
 {
-  "version": "1.12.8.1691",
+  "version": "1.12.8.1698",
   "description": "A port of the clojure bash script to Clojure",
   "homepage": "https://github.com/borkdude/deps.clj",
   "license": "EPL-1.0",
   "depends": "extras/vcredist2022",
   "architecture": {
     "64bit": {
-      "url": "https://ghgo.xyz/https://github.com/borkdude/deps.clj/releases/download/v1.12.8.1691/deps.clj-1.12.8.1691-windows-amd64.zip",
-      "hash": "98de6214eb7c917bae625da76e039591941e2a82e40532eb6ac2246c805d8c55"
+      "url": "https://ghgo.xyz/https://github.com/borkdude/deps.clj/releases/download/v1.12.8.1698/deps.clj-1.12.8.1698-windows-amd64.zip",
+      "hash": "4873de9875b930e5d5099905c484d5f40733daebb21130aa9c18f093c2d6e39b"
     }
   },
   "bin": "deps.exe",

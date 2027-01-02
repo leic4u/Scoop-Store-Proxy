@@ -1,12 +1,12 @@
 {
-  "version": "0.6.4-rc.3",
+  "version": "0.6.4-rc.4",
   "description": "Desktop app for managing coding agents and their tasks on local and remote machines.",
   "homepage": "https://github.com/0xfe-project/eta",
   "license": "MIT",
   "architecture": {
     "64bit": {
-      "url": "https://ghgo.xyz/https://github.com/0xfe-project/eta/releases/download/desktop-v0.6.4-rc.3/eta-desktop-windows-x64.zip",
-      "hash": "aa8ff45c465daa448365b9d611ed836baee5a9665fe5691a7331745db932ae49"
+      "url": "https://ghgo.xyz/https://github.com/0xfe-project/eta/releases/download/desktop-v0.6.4-rc.4/eta-desktop-windows-x64.zip",
+      "hash": "2044662d749d8b5a2df2306c7019909e8f42cf7ce8444c9fe10d1cb2015142a5"
     }
   },
   "extract_dir": "Eta",

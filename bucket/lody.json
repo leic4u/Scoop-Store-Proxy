@@ -1,12 +1,12 @@
 {
-  "version": "0.127.0",
+  "version": "0.128.0",
   "description": "A shared workspace for the coding agents your team already uses",
   "homepage": "https://lody.ai",
   "license": "Apache-2.0",
   "architecture": {
     "64bit": {
-      "url": "https://updates.lody.ai/production/Lody-0.127.0-x64-setup.exe#/dl.7z",
-      "hash": "sha512:8605662f1ddfa1155dce8270910febc136e0d7f5bf428ef33b92c53a475f62c51d3b30473f13c638b65436288d8eb3321b7923def37c3b40426633a74f408672",
+      "url": "https://updates.lody.ai/production/Lody-0.128.0-x64-setup.exe#/dl.7z",
+      "hash": "sha512:8a0d8b15386ce44dd748cd414f938f151365fc72496a1d85f2672e62289241532907499c13258246c95f72dc2a28d8cf50d4f9f7916fe5b45c4a82146cc7444b",
       "pre_install": [
         "Expand-7zipArchive \"$dir\\`$PLUGINSDIR\\app-64.7z\" \"$dir\"",
         "Remove-Item \"$dir\\`$*\", \"$dir\\Uninstall*\" -Recurse -ErrorAction SilentlyContinue"

@@ -1829,6 +1829,7 @@ bucket/TorchBrowser.json, dodorz/scoop, 0
 bucket/TotalRegistry-Portable.json, ACooper81/scoop-apps, 1
 bucket/TotalUninstallPro.json, kkzzhizhou/scoop-zapps, 1
 bucket/TouchpadBlocker.json, dodorz/scoop, 0
+bucket/ToysRust.json, dodorz/scoop, 1
 bucket/TraeCN.json, dodorz/scoop, 0
 bucket/TraeWork.json, dodorz/scoop, 0
 bucket/TraeWorkCN.json, dodorz/scoop, 0
@@ -3738,7 +3739,7 @@ bucket/daozai.json, DoveBoy/Apps, 1
 bucket/dapr-cli.json, ScoopInstaller/Main, 1
 bucket/dark.json, ScoopInstaller/Main, 1
 bucket/darker.json, naderi/scoop-bucket, 1
-bucket/darkline.json, dodorz/scoop, 1
+bucket/darkline.json, batkiz/backit, 1
 bucket/darkplaces.json, Calinou/scoop-games, 0
 bucket/darktable-np.json, ScoopInstaller/Nonportable, 1
 bucket/darktable.json, ScoopInstaller/Extras, 1
@@ -12363,7 +12364,7 @@ bucket/xebra.json, Calinou/scoop-games, 0
 bucket/xemu-dev.json, Calinou/scoop-games, 1
 bucket/xemu.json, Calinou/scoop-games, 1
 bucket/xenia-canary.json, Calinou/scoop-games, 1
-bucket/xenia-edge.json, borger/scoop-emulators, 1
+bucket/xenia-edge.json, Calinou/scoop-games, 1
 bucket/xenia.json, Calinou/scoop-games, 1
 bucket/xenos.json, HUMORCE/nuke, 1
 bucket/xenu.json, ScoopInstaller/Extras, 0
